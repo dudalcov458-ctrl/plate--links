@@ -676,7 +676,7 @@
             let message = `Здравствуйте! Заказал карту/выполнил задание "${taskName}". Как получить выплату${amount ? ` ${amount} ₽` : ''}?`;
             
             // Открываем Telegram с автоматическим сообщением
-            window.open(`https://t.me/oOVERRCLOCKktext=${encodeURIComponent(message)}`, '_blank');
+            window.open(`https://t.me/oOVERRCLOCKk?text=${encodeURIComponent(message)}`, '_blank');
             
             // Показываем уведомление
             showNotification(`Сообщение отправлено в Telegram: @oOVERRCLOCKk`);
@@ -758,3 +758,4 @@
 </body>
 
 </html>
+
